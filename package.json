@@ -1,0 +1,21 @@
+{
+  "name": "sourcebuddy-qa-console",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SourceBuddy Chatbot QA & Issue Triage Console",
+  "scripts": {
+    "dev": "node server/index.js",
+    "dev:server": "node server/index.js",
+    "build": "node --check client/dist/app.js && node --check server/index.js",
+    "start": "node server/index.js",
+    "test": "node --test server/tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "type": "module"
+}

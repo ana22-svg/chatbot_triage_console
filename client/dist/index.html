@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1020" />
+    <title>SourceBuddy — QA Console</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside>
+        <a class="brand" href="#dashboard"><span>✦</span> SourceBuddy <small>QA CONSOLE</small></a>
+        <nav>
+          <a href="#dashboard" data-view="dashboard">Overview</a>
+          <a href="#triage" data-view="triage">Triage board <b id="unreviewed">0</b></a>
+          <a href="#traces" data-view="traces">Answer traces</a>
+          <a href="#tests" data-view="tests">Regression tests</a>
+          <a href="#knowledge" data-view="knowledge">Fix workbench</a>
+        </nav>
+        <div class="side-note"><strong>SourceBuddy</strong><br>Quality operations<br><span class="online">●</span> API connected</div>
+      </aside>
+      <main>
+        <header><div><p class="eyebrow" id="crumb">QUALITY OPERATIONS</p><h1 id="page-title">Overview</h1></div><button class="primary" id="ask-button">+ Test an answer</button></header>
+        <section id="app"></section>
+      </main>
+    </div>
+    <dialog id="modal"></dialog>
+    <div id="toast"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
